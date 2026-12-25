@@ -259,6 +259,71 @@ The system must:
 - Preserve every transaction.
 - Support transaction corrections and reversals.
 
+___________________________________
+
+4.4 Flexible Pricing and Negotiated Sales
+
+StockPilot must support businesses whose products do not have fixed selling prices.
+
+Some businesses determine their final selling prices through negotiations with customers, product demand, purchase quantities, customer relationships and prevailing market conditions.
+
+The system must accommodate both fixed-price and flexible-pricing business models.
+
+Supported pricing models
+
+1. Fixed pricing: A product has one defined selling price.
+2. Negotiable pricing: The seller and buyer agree on the final selling price.
+3. Price-range pricing: The seller defines an expected or acceptable price range.
+4. Quote-based pricing: The seller determines the price for each order or customer.
+
+Pricing requirements
+
+The system must allow authorised users to:
+
+- Select a pricing model for each product or product variant.
+- Record an advertised or reference price.
+- Define a minimum acceptable price where applicable.
+- Define a maximum expected price where applicable.
+- Enter the actual agreed selling price when recording a sale.
+- Record discounts and negotiated price adjustments.
+- Record the salesperson responsible for the negotiation.
+- Identify sales completed below a configured minimum price.
+- Require additional authorisation where the business has configured such restrictions.
+
+Negotiated sales processing
+
+When a user records a sale involving a negotiable product, StockPilot must request or extract the actual agreed selling price.
+
+The system must calculate the transaction using that agreed price rather than automatically applying the product's reference price.
+
+The final agreed selling price must be preserved in the sale-item record.
+
+Pricing safeguards
+
+- StockPilot must never assume that an advertised price is the actual transaction price.
+- The system must not automatically reject a negotiated price unless the business has configured an applicable restriction.
+- Any authorised sale below a configured minimum price must be traceable.
+- Historical transaction prices must not change when a product's pricing settings are updated.
+- Reports must use actual completed transaction prices.
+- AI must not independently decide or invent the final price.
+
+Pricing analytics
+
+StockPilot should eventually provide:
+
+- Average selling price per product.
+- Highest and lowest recorded selling prices.
+- Average discount or price reduction.
+- Profitability by actual selling price.
+- Comparison between reference prices and actual selling prices.
+- Analysis of how negotiated prices affect business profitability.
+
+4.5 Sales Management
+
+Sales management must support fixed-price and negotiated-price transactions, partial payments, outstanding balances, returns and transaction corrections.
+
+______________________________________
+
 4.4 Receipt processing
 
 The system should support forwarded receipts and receipt images.
